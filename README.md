@@ -20,7 +20,7 @@ The 20% held-out split (114 rows) is saved as `test_data.csv` and is the file us
 
 ## c. GitHub Repository Link
 
-> `<PASTE YOUR GITHUB REPOSITORY URL HERE AFTER YOU PUSH THIS PROJECT>`
+> `https://github.com/Berlinbenilo/ml_assignment/`
 
 ## d. Models Used
 
